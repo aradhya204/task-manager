@@ -1,5 +1,7 @@
 # AI Task Manager
 
+A full-stack, responsive task management application built with Angular, Node.js, Express, and MongoDB. It allows users to securely log in and manage their daily tasks with a modern UI, providing features like live search, task status tracking, and timestamping.
+
 ## Tech Stack
 - Angular
 - Node.js

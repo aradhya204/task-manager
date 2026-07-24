@@ -27,7 +27,7 @@ import { Task } from '../../services/task.service';
         <p class="task-desc">{{ task.description || 'No description provided.' }}</p>
         
         <div class="task-footer">
-          <span class="date">{{ task.createdAt | date:'MMM d, yyyy' }}</span>
+          <span class="date">{{ task.createdAt | date:'MMM d, yyyy, h:mm a' }}</span>
           <button 
             *ngIf="task.status === 'pending'" 
             class="btn btn-primary btn-sm" 
